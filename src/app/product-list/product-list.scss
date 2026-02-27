@@ -1,0 +1,54 @@
+/* Grid */
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* Tarjeta */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 6px 18px rgba(75, 46, 131, 0.08);
+  border: 1px solid #ece6f6;
+  transition: all 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(75, 46, 131, 0.15);
+}
+
+/* Nombre */
+.card h3 {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+  color: #2e1a47;
+  font-weight: 500;
+}
+
+/* Precio */
+.price {
+  font-size: 22px;
+  font-weight: 600;
+  color: #6a0dad;
+  margin-bottom: 20px;
+}
+
+/* Botón */
+.card button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #6a0dad;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.card button:hover {
+  background: #4b0082;
+}
